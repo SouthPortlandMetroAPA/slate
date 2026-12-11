@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Get Slate</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f2f46'/%3E%3Cpath d='M9 17l5 5 9-12' fill='none' stroke='%23fff' stroke-width='3.5'/%3E%3C/svg%3E">
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; font: 17px/1.55 "Segoe UI", system-ui, sans-serif; color: #17212f; background: #fff }
+  main { max-width: 640px; margin: 0 auto; padding: 48px 24px 64px }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 12px }
+  h2 { font-size: 20px; margin: 36px 0 8px }
+  p { margin: 0 0 16px } ol { margin: 0; padding-left: 26px } li { margin: 0 0 12px; padding-left: 4px }
+  .get { display: inline-block; padding: 12px 26px; border-radius: 8px; background: #1f2f46; color: #fff; font-weight: 600; text-decoration: none }
+  .get:hover { background: #2c4162 } .get:focus-visible { outline: 3px solid #e08a00; outline-offset: 3px }
+  .small { color: #46566d; font-size: 15px }
+</style>
+<main>
+  <h1 id="title">Get Slate</h1>
+  <div id="here">
+    <p>This puts Slate on this computer and opens it. Already have it? Use the <b>Slate</b> icon on your desktop.</p>
+    <p><a class="get" href="Install-Slate.cmd" download="Install Slate.cmd" id="button">Save and open Slate</a></p>
+    <p id="now" role="status" hidden><b>Now click the saved file, Install Slate,</b> in your browser's downloads. Slate opens by itself.</p>
+
+    <h2>What to do</h2>
+    <ol>
+      <li><b>Press the button.</b> If your browser says the file isn't commonly downloaded, or could be harmful, choose <b>Keep</b> or <b>Download suspicious file</b>; you may have to press a small arrow first. It says that because Slate is new. <span class="small">(In Edge: the three dots, <b>Keep</b>, <b>Show more</b>, <b>Keep anyway</b>.)</span></li>
+      <li><b>Click the saved file,</b> Install Slate, in your browser's downloads. If Windows warns that it doesn't know who made it, and you got it from this page, choose <b>Run</b>, or <b>More info</b> and then <b>Run anyway</b>.</li>
+      <li><b>Slate opens by itself.</b> From then on, use the <b>Slate</b> icon on your desktop.</li>
+    </ol>
+
+    <h2>If that doesn't work</h2>
+    <p>Slate needs Google Chrome. If this computer doesn't have it, get it at <a href="https://www.google.com/chrome/">google.com/chrome</a>, then press the button again.</p>
+    <p>Or get <a href="Slate.zip" download>the zip</a>: right-click it in your Downloads folder, choose <b>Extract All</b>, and in the folder that opens, double-click <b>Install Slate</b>.</p>
+    <p>If Windows gives you no way to run it, stop there and tell whoever gave you this link. Don't turn off any Windows protection.</p>
+  </div>
+  <p class="small">Slate never sends your reports anywhere. When it opens, it looks on this site for a newer version, and sends nothing about you.</p>
+</main>
+<script>
+  document.getElementById('button').addEventListener('click', () => { document.getElementById('now').hidden = false; });
+  if (!/Windows NT/.test(navigator.userAgent)) {
+    document.getElementById('title').textContent = 'Open this page on your Windows computer.';
+    document.getElementById('here').hidden = true;
+  }
+</script>
+</html>
